@@ -7,4 +7,6 @@ class Solution:
                 count_p += 1
             elif i < 0 :
                 count_m += 1
-        return max(count_m , count_p)
+        if count_p > count_m:
+            return count_p
+        return count_m
