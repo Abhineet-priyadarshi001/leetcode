@@ -181,6 +181,7 @@
 | [0136-single-number](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Sliding Window
 |  |
