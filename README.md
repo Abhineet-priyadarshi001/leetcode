@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -162,6 +163,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -173,6 +175,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Abhineet-priyadarshi001/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Bit Manipulation
